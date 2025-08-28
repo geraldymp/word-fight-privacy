@@ -1,6 +1,6 @@
 # Privacy Policy for Word Fight
 
-Geraldy Martin built the Word Fight app as a free game. This SERVICE is provided by Geraldy Martin at no cost and is intended for use as is.
+We are as Geyo Studio built the Word Fight app as a free game. This SERVICE is provided by us at no cost and is intended for use as is.
 
 This page is used to inform visitors regarding our policies with the collection, use, and disclosure of Personal Information if anyone decided to use our Service.
 
@@ -36,4 +36,4 @@ We may update our Privacy Policy from time to time. Thus, you are advised to rev
 
 ## Contact Us
 
-If you have any questions or suggestions about our Privacy Policy, do not hesitate to contact us at **your-email@example.com**.
+If you have any questions or suggestions about our Privacy Policy, do not hesitate to contact us at **geyostudio@gmail.com**.
